@@ -196,7 +196,6 @@ tcp://y.zbin.eu:7743
 tcp://yes.loki:5000
 tcp://yg-mel.magicum.net:23801
 tcp://yg-ovb.magicum.net:32332
-tcp://yg-sin.magicum.net:23901
 tcp://yg-syd.magicum.net:23701
 tcp://yg-tyo.magicum.net:32334
 tcp://yg-vvo.magicum.net:29330
@@ -349,7 +348,6 @@ tls://wwire.su:2231
 tls://xmgzqfidm3zn4y3vfljqiuyfxorifntjca3rfnwv3dbbfcrx4uca.b32.i2p:30112
 tls://yg-mel.magicum.net:23800
 tls://yg-ovb.magicum.net:32333
-tls://yg-sin.magicum.net:23900
 tls://yg-syd.magicum.net:23700
 tls://yg-tyo.magicum.net:32333
 tls://yg-vvo.magicum.net:29331

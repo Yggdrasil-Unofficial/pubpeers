@@ -54,8 +54,8 @@
   ],
   "chile": [
     [
-      "tcp://ygg.nadeko.net:44441",
-      "tls://ygg.nadeko.net:44442"
+      "tcp://koishi.nadeko.net:44441",
+      "tls://koishi.nadeko.net:44442"
     ],
     [
       "tcp://satori.nadeko.net:44441",
@@ -363,8 +363,8 @@
       "tcp://thatmaidguy.fvds.ru:7991"
     ],
     [
-      "tcp://cirno.nadeko.net:44441",
-      "tls://cirno.nadeko.net:44442"
+      "tcp://daiyousei.nadeko.net:44441",
+      "tls://daiyousei.nadeko.net:44442"
     ],
     [
       "tls://nl1.route172.de:443?key=000000002643ae27bad63e2a81f1d30554ce9ea634f5990062a9e079e23593cd",
@@ -829,10 +829,6 @@
     [
       "tcp://marisa.nadeko.net:44441",
       "tls://marisa.nadeko.net:44442"
-    ],
-    [
-      "tcp://kisume.nadeko.net:44441",
-      "tls://kisume.nadeko.net:44442"
     ],
     [
       "tls://ygg-google.axxa.dev:18080",

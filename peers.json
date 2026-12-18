@@ -280,6 +280,14 @@
       "tls://mm6nn75i3xfy7yc3dlj567gz3eq4qram55beqfw5ogf5lfj6hjoq.b32.i2p:555"
     ]
   ],
+  "india": [
+    [
+      "tls://137.23.58.118:8443",
+      "tls://[2603:c021:400b:6d00:0:d7cc:493c:af46]:8443",
+      "quic://137.23.58.118:8443",
+      "quic://[2603:c021:400b:6d00:0:d7cc:493c:af46]:8443"
+    ]
+  ],
   "indonesia": [
     [
       "tls://supanadit.com:15021",

@@ -122,6 +122,10 @@
     ],
     [
       "tls://46.105.80.168:56603"
+    ],
+    [
+      "wss://ygg2.asriyan.me/ygg",
+      "tls://ygg2.asriyan.me:8443"
     ]
   ],
   "germany": [

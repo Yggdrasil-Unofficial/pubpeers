@@ -376,6 +376,7 @@ tls://ygg.mkg20001.io:443
 tls://ygg.mnpnk.com:443
 tls://ygg1.grin.hu:42444
 tls://ygg1.mk16.de:1338?key=0000000087ee9949eeab56bd430ee8f324cad55abf3993ed9b9be63ce693e18a
+tls://ygg2.asriyan.me:8443
 tls://ygg2.mk16.de:1338?key=000000d80a2d7b3126ea65c8c08fc751088c491a5cdd47eff11c86fa1e4644ae
 tls://ygg4.mk16.de:1338?key=000000573433e11f23768b078bcdc10b42712a7b131d6d04b82042ffc0c97df0
 tls://ygg6.mk16.de:1338?key=0000005e5ced06fd4d465bc651c5deb6d70cbe82d36efb68c0450268eaaa5384
@@ -423,3 +424,4 @@ wss://ygg-evn-1.wgos.org:443
 wss://ygg.ch.mvault.ru.net:443
 wss://ygg.fi.mvault.ru.net:443
 wss://ygg.mvault.ru.net:443
+wss://ygg2.asriyan.me/ygg

@@ -376,6 +376,12 @@
       "tls://box.paulll.cc:13338"
     ],
     [
+      "tcp://server.i113d.ru:12631",
+      "tls://server.i113d.ru:12632",
+      "quic://server.i113d.ru:12633",
+      "ws://server.i113d.ru:12634"
+    ],
+    [
       "tcp://37.192.232.33:8080",
       "tls://37.192.232.33:442"
     ],

@@ -47,6 +47,7 @@ quic://ralsei.ru:12345
 quic://scandic.us:2013
 quic://scarlet.mboa.dev:3443
 quic://se.laerad.top:54001?key=29512833cbca43f1f0bb1833d0edcb45791e66f7955c577b57fd0fc78892e2f8
+quic://server.i113d.ru:12633
 quic://sto01.yggdrasil.hosted-by.skhron.eu:8885?key=ce8cfa43b8c9e71c1fe31832b39403f23166f2bac12d52c755d9ac68f55da81c
 quic://supanadit.com:15022
 quic://us.laerad.top:54001?key=c81bc11f522837d2def65768a2593e30cdfa65de856fa129f1aa18e55ba3a484
@@ -126,6 +127,7 @@ tcp://s2.i2pd.xyz:39565
 tcp://satori.nadeko.net:44441
 tcp://sb.eldritcht.fun:47737
 tcp://scandic.us:2011
+tcp://server.i113d.ru:12631
 tcp://sto01.yggdrasil.hosted-by.skhron.eu:8883?key=ce8cfa43b8c9e71c1fe31832b39403f23166f2bac12d52c755d9ac68f55da81c
 tcp://u-neroit.ru:7000
 tcp://uk-lon1.ygg-public-peers.h.wer.ee:17160
@@ -240,6 +242,7 @@ tls://satori.nadeko.net:44442
 tls://sb.eldritcht.fun:47736
 tls://scandic.us:2012
 tls://se.laerad.top:54001?key=29512833cbca43f1f0bb1833d0edcb45791e66f7955c577b57fd0fc78892e2f8
+tls://server.i113d.ru:12632
 tls://sirsegv.moe:7676
 tls://sto01.yggdrasil.hosted-by.skhron.eu:8884?key=ce8cfa43b8c9e71c1fe31832b39403f23166f2bac12d52c755d9ac68f55da81c
 tls://supanadit.com:15021
@@ -293,6 +296,7 @@ ws://mn.us.ygg.triplebit.org:9010
 ws://mo.us.ygg.triplebit.org:9010
 ws://mskaeza.i113d.ru:12634
 ws://scandic.us:2014
+ws://server.i113d.ru:12634
 ws://sto01.yggdrasil.hosted-by.skhron.eu:8886?key=ce8cfa43b8c9e71c1fe31832b39403f23166f2bac12d52c755d9ac68f55da81c
 ws://vpn.itrus.su:7994
 ws://waw01.yggdrasil.hosted-by.skhron.eu:8886?key=030602cee88a761c68f5f14e1dad430f25238a703b69dc382321a38f833035b0

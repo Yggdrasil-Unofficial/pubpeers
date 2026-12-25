@@ -29,7 +29,7 @@ quic://cm1.wwire.su:2232
 quic://dc.txlyre.website:13371
 quic://de.wwire.su:2232
 quic://des.8px.sk:4321
-quic://dmwp.suckmost.org:8647
+quic://dmwp.1337.cx:8647
 quic://ekb.itrus.su:7993
 quic://ip4.fvm.mywire.org:443?key=000000000143db657d1d6f80b5066dd109a4cb31f7dc6cb5d56050fffb014217
 quic://ip4.nerdvm.mywire.org:443?key=00000000c61d731961a290d127cd3fc03a4c5f3f35b9083559d4c81d48d65854
@@ -104,7 +104,7 @@ tcp://cm1.wwire.su:2230
 tcp://daiyousei.nadeko.net:44441
 tcp://dc.txlyre.website:13372
 tcp://de.wwire.su:2230
-tcp://dmwp.suckmost.org:1337
+tcp://dmwp.1337.cx:1337
 tcp://ekb.itrus.su:7991
 tcp://ip4.fvm.mywire.org:8080?key=000000000143db657d1d6f80b5066dd109a4cb31f7dc6cb5d56050fffb014217
 tcp://ip4.nerdvm.mywire.org:8080?key=00000000c61d731961a290d127cd3fc03a4c5f3f35b9083559d4c81d48d65854
@@ -120,7 +120,6 @@ tcp://marisa.nadeko.net:44441
 tcp://mn.us.ygg.triplebit.org:9000
 tcp://mo.us.ygg.triplebit.org:9000
 tcp://mskaeza.i113d.ru:12631
-tcp://r1.worcester.yggdrasil.novasredes.network:2000
 tcp://r2.worcester.yggdrasil.novasredes.network:2000
 tcp://rendezvous.anton.molyboha.me:50421
 tcp://s2.i2pd.xyz:39565
@@ -207,7 +206,7 @@ tls://daiyousei.nadeko.net:44442
 tls://dc.txlyre.website:1337
 tls://de.wwire.su:2231
 tls://des.8px.sk:4321
-tls://dmwp.suckmost.org:8647
+tls://dmwp.1337.cx:8647
 tls://ekb.itrus.su:7992
 tls://fllrj72kxnenalmmi3uz22ljqnmuex4h2jlhwnapxlzrnn7lknadxuqd.onion:706
 tls://fq3bcn6mnscqo5t7xaxswcfpvr6e245tsjybwz3xurjdw5t7npca.b32.i2p:1337?key=0000000087ee9949eeab56bd430ee8f324cad55abf3993ed9b9be63ce693e18a
@@ -231,7 +230,6 @@ tls://mwk5ztldlqzwz5ksp6fe4zxjhfnpdtencx23aqssqokxhxe4xvopd7id.onion:1337
 tls://nl1.route172.de:443?key=000000002643ae27bad63e2a81f1d30554ce9ea634f5990062a9e079e23593cd
 tls://nxuwjikhsirri2rbrdlphstsn3jr2qzjrsylwkt65rh2miycr5n24tid.onion:706
 tls://p2pkbqdgvabddixbbr2y7vrra4qxq3sejfep2qknfu4owh7e3i622dqd.onion:1337
-tls://r1.worcester.yggdrasil.novasredes.network:2001
 tls://r2.worcester.yggdrasil.novasredes.network:2001
 tls://ralsei.ru:12345
 tls://rdssbb3furycghvyb7c4k6deblp45lnutluymvprw3hloonl6nrq.b32.i2p:1337
@@ -289,7 +287,7 @@ ws://Yggdrasil.UnderEu.Net:37004?origin=*
 ws://cm1.wwire.su:2233
 ws://dc.txlyre.website:13370
 ws://de.wwire.su:2233
-ws://dmwp.suckmost.org:1984
+ws://dmwp.1337.cx:1984
 ws://ekb.itrus.su:7994
 ws://kursk.cleverfox.org:15016
 ws://mn.us.ygg.triplebit.org:9010
